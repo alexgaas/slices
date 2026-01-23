@@ -6,7 +6,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"slices_util"
+	"github.com/alexgaas/slices"
 )
 
 func TestMap(t *testing.T) {

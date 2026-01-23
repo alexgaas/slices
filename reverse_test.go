@@ -1,8 +1,9 @@
 package slices_test
 
 import (
-	"slices_util"
 	"testing"
+
+	"github.com/alexgaas/slices"
 
 	"github.com/stretchr/testify/assert"
 )

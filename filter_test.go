@@ -2,8 +2,9 @@ package slices_test
 
 import (
 	"fmt"
-	"slices_util"
 	"testing"
+
+	"github.com/alexgaas/slices"
 
 	"github.com/stretchr/testify/assert"
 	stdslices "golang.org/x/exp/slices"

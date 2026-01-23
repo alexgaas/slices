@@ -1,4 +1,4 @@
-module slices_util
+module github.com/alexgaas/slices
 
 go 1.25
 
